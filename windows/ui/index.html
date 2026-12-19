@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Линия VPN</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="mark" aria-hidden="true">⌁</span>Линия VPN</div>
+      <nav aria-label="Разделы" id="nav"></nav>
+      <div id="connectionDot" class="sidebar-status"><span></span>VPN выключен</div>
+    </aside>
+    <main id="main" aria-busy="true">
+      <h1>Подключение</h1>
+      <p class="muted" role="status">Загружаем профили…</p>
+    </main>
+  </div>
+</body>
+</html>
